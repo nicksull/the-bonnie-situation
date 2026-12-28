@@ -55,6 +55,14 @@ This plugin is fully functional on its own: it captures submissions and enforces
 
 == Frequently Asked Questions ==
 
+= How do I save Contact Form 7 submissions to the database? =
+
+Install and activate Bonnie alongside Contact Form 7. Every new submission is then saved to your WordPress database as well as emailed, with no changes to your forms. Read them under **Bonnie → Submissions**, and go to **Bonnie → Settings** to choose when they're deleted. Until you set a retention window, entries are kept indefinitely. Submissions sent before a storage plugin was active can't be recovered from WordPress.
+
+= Can I export Contact Form 7 submissions to CSV? =
+
+CSV and JSON export are part of Bonnie Pro, the paid add-on. The free plugin saves, searches and deletes submissions, and supports WordPress's own personal-data export for individual requests.
+
 = Does this interfere with Contact Form 7 sending email? =
 
 No. Capture runs after mail handling and is wrapped so a storage failure is logged silently rather than breaking the form.
